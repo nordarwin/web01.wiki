@@ -105,7 +105,7 @@ function test() {
 **# Svelte Tutorial 01**
 _## by Darwin Gomez_
 
-`
+```
 <script>
   let name = "Darwin";
 </script>
@@ -116,5 +116,5 @@ _## by Darwin Gomez_
 <style>
 </style>
 
-`
+```
 
