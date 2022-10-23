@@ -9,6 +9,56 @@
 ### Topic Subtitle 2
 #### Topic Subtitle 3
 
+1. Step 1.
+2. Step 2.
+3. Step 3….
+4. Step 4….
+5. Step 5….
+* This is a bullet point
+* This one too
+* Also this!
+
+> Text for a quote — 
+> A noble spirit embiggens the smallest mind. — Jebediah Springfield
+
+| col1 | col2| col3 |
+ — — | — — | — -
+
+
+| **Information type** | **Description** |
+ — — | — -
+| info one | this is the first part of the description element of the table |
+| info two | this is the second part of the description element of the table |
+| info three | this is the third part of the description element of the table |
+
+
+Use this code to include an image already uploaded to the repository
+![image alt text](link to the image here)
+Example:
+![nyan cat](https://user-images.githubusercontent.com/32199375/157238831-c4cd3419-e02f-4f0e-8dc3-573609eac6ef.png)
+
+<div align=”left”>
+ <a href=”V[I](https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg)DEO LINK HERE">
+ <img src=”IMAGE LINK HERE" style=”width:100%;”>
+ </a>
+</div>
+EXAMPLE:
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
+         <img src="https://upload.wikimedia.org/wikipedia/en/e/ed/Nyan_cat_250px_frame.PNG" style="width:100%;">
+      </a>
+</div>
+
+
+
+
+
+
+
+
+
+
+
 **# Svelte Tutorial 01**
 _## by Darwin Gomez_
 
