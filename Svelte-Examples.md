@@ -1,6 +1,6 @@
 
 # Svelte Examples
 1. [Primer Programa](#Topic-title-0)
-2. [Topic subtitle](#Topic-subtitle-1)
-3. [Topic subsubtitle](#Topic-subtitle-2)
-4. [Topic subsubsubsubtitle](#Topic-subtitle-3)
+2. [Segundo Programa](#Topic-subtitle-1)
+3. [Tercer Programa](#Topic-subtitle-2)
+4. [Cuarto Programa](#Topic-subtitle-3)
