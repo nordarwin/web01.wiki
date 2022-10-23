@@ -73,7 +73,10 @@ EXAMPLE:
 - [[Debugging]]
 - [[Testing]]
 ...
-`
+
+#codigo 1
+
+```
 # Label wrapping format
 <label>
   User Name
@@ -87,10 +90,14 @@ EXAMPLE:
 # Unwrapped label format
 <label for="username">User Name</label>
 <input id="username" type="text" />
+```
 
-`
-
-
+#codigo 2
+```
+function test() {
+  console.log("notice the blank line before this function?");
+}
+```
 
 
 
