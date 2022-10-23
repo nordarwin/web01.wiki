@@ -74,15 +74,19 @@ EXAMPLE:
 - [[Testing]]
 ...
 `
+# Label wrapping format
+<label>
+  User Name
+  <input id="username" type="text" />
+</label>
+<label>
+  You accept the terms and conditions?
+  <input id="username" type="checkbox" />
+</label>
 
-<form method="post" class="form-inline">
-<input type="text" disabled />
-
-<input type="checkbox" value="1" checked />
-
-<select>
-  <option value="1" selected>1</option>
-</select>
+# Unwrapped label format
+<label for="username">User Name</label>
+<input id="username" type="text" />
 
 `
 
