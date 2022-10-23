@@ -6,8 +6,8 @@ _## by Darwin Gomez_
   let name = "Darwin";
 </script>
 
-  <h1>Vite + Svelte</h1>
-  <h1>Hello: {name}</h1>
+  <h5>Vite + Svelte</h5>
+  <h5>Hello: {name}</h5>
 
 <style>
 </style>
