@@ -95,6 +95,21 @@ _## by Darwin Gomez_
 
 ```
 
+**# Counter Svelte**
+_## by Darwin Gomez_
+
+```
+<script>
+  let count = 0
+  const increment = () => {
+    count += 1
+  }
+</script>
+
+<button on:click={increment}>
+  count is {count}
+</button>
+```
 
 
 4. [Cuarto Programa](#Topic-subtitle-3)
