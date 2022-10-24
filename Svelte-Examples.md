@@ -22,20 +22,20 @@ _## by Darwin Gomez_
 2. [Segundo Programa](#Topic-subtitle-1)
 
 
-**# Svelte Tutorial 01**
+**# Svelte Tutorial 02**
 _## by Darwin Gomez_
 
 ```
-<script>
-  let name = "Darwin";
-</script>
-
-  <h5>Vite + Svelte</h5>
-  <h5>Hello: {name}</h5>
+<script></script>
+<p>Styled!</p>
 
 <style>
+	p {
+		color: purple;
+		font-family: 'Comic Sans MS', cursive;
+		font-size: 2em;
+	}
 </style>
-
 ```
 
 
